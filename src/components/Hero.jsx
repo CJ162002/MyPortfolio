@@ -98,11 +98,11 @@ const Hero = () => {
       >
         <button
           onClick={() =>
-            document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })
+            document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })
           }
           className="px-8 py-3 bg-blue-500 hover:bg-blue-600 transition rounded-xl text-white font-medium shadow-lg hover:shadow-blue-500/30"
         >
-          Explore My Work
+          Explore My Projects
         </button>
 
         <a
